@@ -12,19 +12,19 @@
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>建設PM/CM事業 | 妹尾和俊一級建築士事務所</title>
+    <title>建設PM/CM事業 | Archi Hack合同会社</title>
     <meta name="description" content="手間のかかる改修工事を、もっと楽でスマートに。1日300万人が利用する渋谷駅改修を牽引した一級建築士が、あなたの代わりにプロジェクトを推進します。">
     <link rel="icon" href="favicon.jpg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header id="header">
         <div class="header-inner">
             <div class="logo">
-                <a href="#"><img src="rogo.jpg" alt="妹尾和俊一級建築士事務所"></a>
+                <a href="https://archihack.jp/" class="logo-link" aria-label="Archi Hack トップへ"><img src="archihack_mark.png" alt="" width="168" height="200"><span class="logo-name">ARCHI HACK</span></a>
             </div>
             <nav class="pc-nav">
                 <ul>
@@ -59,7 +59,7 @@
 
     <!-- ファーストビュー -->
     <!-- ファーストビュー -->
-    <section class="hero" style="background-image: url('top.png'); background-position: center top; margin-top: 80px; height: calc(100vh - 80px); min-height: 650px;">
+    <section class="hero" style="background-image: url('top.jpg'); background-position: center top; margin-top: 80px; height: calc(100vh - 80px); min-height: 650px;">
         <div class="hero-overlay" style="background: linear-gradient(135deg, rgba(10,25,47,0.85) 0%, rgba(10,25,47,0.95) 100%);"></div>
         <div class="hero-content fade-in-up" style="max-width: 1100px;">
             <h1 class="hero-title" style="font-size: 64px; margin-bottom: 40px; line-height: 1.4; text-shadow: 0 10px 30px rgba(0,0,0,0.8);">
@@ -131,7 +131,7 @@
             <span class="solution-badge" style="background: #fff; color: var(--primary-color); box-shadow: 0 10px 20px rgba(0,0,0,0.1); padding: 12px 30px; font-size: 20px;">そのお悩み、私たちが解決します</span>
             
             <p class="solution-sub-text" style="color: #fff; font-size: 24px; margin-bottom: 80px; margin-top: 30px; line-height: 1.8;">
-                当事務所が施主様の<strong style="color: var(--accent-color); font-size: 32px;">「完全なる右腕」</strong>となって、<br class="pc-only">
+                Archi Hackが施主様の<strong style="color: var(--accent-color); font-size: 32px;">「完全なる右腕」</strong>となって、<br class="pc-only">
                 改修プロジェクトを推進します。
             </p>
 
@@ -338,10 +338,10 @@
             </div>
             <div class="profile-wrap">
                 <div class="profile-img">
-                    <img src="DSC00239.JPG" alt="代表 妹尾 和俊">
+                    <img src="profile.jpg" alt="代表 妹尾 和俊" loading="lazy" width="640" height="800">
                 </div>
                 <div class="profile-content">
-                    <p class="profile-role">代表 / 一級建築士</p>
+                    <p class="profile-role">Archi Hack合同会社 代表社員 / 一級建築士</p>
                     <h3 class="profile-name">妹尾 和俊 <span>Kazutoshi Senoo</span></h3>
                     <ul class="profile-history">
                         <li>広島県出身 / 大阪大学大学院卒</li>
@@ -355,10 +355,10 @@
                         </p>
                         <p>
                             一級建築士としての経験を活かし、技術だけじゃなくて、本当の意味で施主様をサポートできないか。
-                            そのような思いから、この事務所を立ち上げました。
+                            そのような思いから、Archi Hackを立ち上げました。
                         </p>
                         <p>
-                            当事務所に所属するのは全員が経験豊富な一級建築士です。（所属：9名）<br>
+                            Archi Hackに所属するのは全員が経験豊富な一級建築士です。（所属：11名）<br>
                             何よりもお客様の気持ちに寄り添ってサポートをすることを強みにしています。
                             不安や疑問がたくさんで、どこから手をつけていいかもわからない、そんなお客様の夢を実現する力になれたら非常に嬉しいです。
                         </p>
@@ -376,10 +376,8 @@
                     <h2 class="section-title">まずは無料相談から</h2>
                 </div>
                 <p class="contact-lead">プロジェクトについてのご相談、概算のお見積りなど、<br class="pc-only">まずはお気軽にお問い合わせください。</p>
-                <form class="contact-form" action="https://formsubmit.co/home@sk-architect.net" method="POST">
+                <form class="contact-form" id="pmContactForm">
                     <!-- FormSubmit Configuration -->
-                    <input type="hidden" name="_subject" value="【建設PM/CM事業】Webサイトからのお問い合わせ">
-                    <input type="hidden" name="_next" value="https://sk-architect.net/thanks/"> 
                     <!-- 注意: 上記の_nextURLは必要に応じてサンクスページ等に変更してください -->
 
                     <div class="form-group">
@@ -404,6 +402,7 @@
                     </div>
                     <div class="form-submit">
                         <button type="submit" class="submit-btn">無料で相談・問い合わせる</button>
+                        <p class="form-status" id="pmFormStatus" role="status" aria-live="polite"></p>
                     </div>
                 </form>
             </div>
@@ -413,13 +412,14 @@
     <!-- フッター -->
     <footer class="footer">
         <div class="container">
-            <h2 style="font-size: 20px; font-weight: 700; color: var(--primary-color); margin-bottom: 20px;">妹尾和俊一級建築士事務所</h2>
-            <p class="footer-tel">TEL: <a href="tel:050-8893-6091">050-8893-6091</a></p>
+            <h2 style="font-size: 20px; font-weight: 700; color: #fff; margin-bottom: 8px;">Archi Hack合同会社</h2>
+            <p style="font-size: 14px; color: rgba(255,255,255,.7); margin-bottom: 20px;">東京都港区南青山三丁目1番36号 青山丸竹ビル6F</p>
             <div class="footer-links">
-                <a href="#">プライバシーポリシー</a>
-                <a href="#">特定商取引法に基づく表示</a>
+                <a href="https://archihack.jp/" target="_blank" rel="noopener">Archi Hack トップ</a>
+                <a href="https://archihack.jp/privacy.html" target="_blank" rel="noopener">プライバシーポリシー</a>
+                <a href="https://archihack.jp/tokushoho.html" target="_blank" rel="noopener">特定商取引法に基づく表示</a>
             </div>
-            <p class="copyright">&copy; 2026 妹尾和俊一級建築士事務所. All Rights Reserved.</p>
+            <p class="copyright">&copy; 2026 Archi Hack LLC. All Rights Reserved.</p>
         </div>
     </footer>
 

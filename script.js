@@ -110,4 +110,49 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 
+
+    /* -----------------------------------------------
+       お問い合わせ（Google Apps Script 経由で
+       k.senoo@archihack.jp / home@ / office@inspection-partners.com に届く）
+       ----------------------------------------------- */
+    const FORM_ENDPOINT = 'https://script.google.com/macros/s/AKfycby3M6aoS7_IVt6oaAoTwAf03PEIgFKipVQKPSuH_DGh2MN23xZgYR7EYn2gU9A20CsG/exec';
+    const pmForm = document.getElementById('pmContactForm');
+    const pmStatus = document.getElementById('pmFormStatus');
+    if (pmForm) {
+        pmForm.addEventListener('submit', e => {
+            e.preventDefault();
+            const btn = pmForm.querySelector('.submit-btn');
+            const original = btn.textContent;
+            btn.textContent = '送信中...';
+            btn.disabled = true;
+            pmStatus.textContent = '';
+            pmStatus.className = 'form-status';
+            const f = new FormData(pmForm);
+            const company = (f.get('company') || '').trim();
+            const phone = (f.get('phone') || '').trim();
+            const data = new URLSearchParams();
+            data.append('お名前', f.get('name') || '');
+            data.append('email', f.get('email') || '');
+            data.append('ご相談の種類', '建設PM/CM（PM紹介ページから）');
+            data.append('件名', '建設PM/CMのご相談' + (company ? '（' + company + '）' : ''));
+            data.append('お問い合わせ内容',
+                '法人名：' + (company || 'なし') + '\n電話番号：' + (phone || 'なし') + '\n\n' + (f.get('message') || ''));
+            fetch(FORM_ENDPOINT, { method: 'POST', body: data })
+                .then(res => res.json())
+                .then(json => {
+                    if (String(json.success) !== 'true') throw new Error(json.message || 'send failed');
+                    pmStatus.textContent = 'お問い合わせありがとうございます。送信が完了しました。';
+                    pmStatus.classList.add('ok');
+                    pmForm.reset();
+                })
+                .catch(() => {
+                    pmStatus.textContent = '送信できませんでした。時間をおいて、もう一度お試しください。';
+                    pmStatus.classList.add('err');
+                })
+                .finally(() => {
+                    btn.textContent = original;
+                    btn.disabled = false;
+                });
+        });
+    }
 });
