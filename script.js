@@ -72,6 +72,7 @@ document.addEventListener('DOMContentLoaded', () => {
         data.append('お名前', f.get('name') || '');
         data.append('email', f.get('email') || '');
         data.append('ご相談の種類', '建設PM/CM（PM紹介ページから）');
+        data.append('送信元', 'pm');
         data.append('件名', '建設PM/CMのご相談' + (company ? '（' + company + '）' : ''));
         data.append('お問い合わせ内容', '法人名：' + (company || 'なし') + '\n電話番号：' + (phone || 'なし') + '\n\n' + (f.get('message') || ''));
         fetch(FORM_ENDPOINT, { method: 'POST', body: data })
