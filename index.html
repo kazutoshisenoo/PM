@@ -7,421 +7,340 @@
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-
       gtag('config', 'G-E5R55VLYTK');
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>建設PM/CM事業 | Archi Hack合同会社</title>
-    <meta name="description" content="手間のかかる改修工事を、もっと楽でスマートに。1日300万人が利用する渋谷駅改修を牽引した一級建築士が、あなたの代わりにプロジェクトを推進します。">
-    <link rel="icon" href="favicon.jpg">
+    <meta name="description" content="手間のかかる改修工事を、もっと楽でスマートに。施主として渋谷駅改修などを担当してきた一級建築士が、発注者の右腕としてプロジェクトを推進します。">
+    <meta property="og:title" content="建設PM/CM事業 | Archi Hack合同会社">
+    <meta property="og:image" content="pm_hero.jpg">
+    <link rel="icon" href="favicon.jpg" type="image/jpeg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;800&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header id="header">
         <div class="header-inner">
-            <div class="logo">
-                <a href="https://archihack.jp/" class="logo-link" aria-label="Archi Hack トップへ"><img src="archihack_mark.png" alt="" width="168" height="200"><span class="logo-name">ARCHI HACK</span></a>
-            </div>
-            <nav class="pc-nav">
+            <a href="https://archihack.jp/" class="logo" aria-label="Archi Hack トップへ">
+                <img src="archihack_mark.png" alt="" width="168" height="200">
+                <span class="logo-text">
+                    <span class="logo-name">ARCHI HACK</span>
+                    <span class="logo-sub">PROJECT / CONSTRUCTION MANAGEMENT</span>
+                </span>
+            </a>
+            <button class="menu-btn" aria-label="メニューを開く" aria-expanded="false"><span></span><span></span><span></span></button>
+            <nav id="nav">
                 <ul>
-                    <li><a href="#problems">お悩み</a></li>
-                    <li><a href="#benefits">メリット</a></li>
-                    <li><a href="#reasons">選ばれる理由</a></li>
+                    <li><a href="#problem">課題</a></li>
+                    <li><a href="#service">サービス</a></li>
+                    <li><a href="#record">実績</a></li>
                     <li><a href="#flow">流れ</a></li>
                     <li><a href="#faq">よくある質問</a></li>
+                    <li><a href="#contact" class="nav-cta">無料相談</a></li>
                 </ul>
             </nav>
-            <div class="cta-btn header-cta">
-                <a href="#contact">無料相談はこちら</a>
-            </div>
-            <div class="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
+            <div class="overlay" id="overlay"></div>
         </div>
     </header>
 
-    <div class="sp-menu">
-        <ul>
-            <li><a href="#problems">お悩み</a></li>
-            <li><a href="#benefits">メリット</a></li>
-            <li><a href="#reasons">選ばれる理由</a></li>
-            <li><a href="#flow">ご利用の流れ</a></li>
-            <li><a href="#faq">よくある質問</a></li>
-            <li><a href="#contact" class="sp-cta">無料相談はこちら</a></li>
-        </ul>
-    </div>
-
-    <!-- ファーストビュー -->
-    <!-- ファーストビュー -->
-    <section class="hero" style="background-image: url('top.jpg'); background-position: center top; margin-top: 80px; height: calc(100vh - 80px); min-height: 650px;">
-        <div class="hero-overlay" style="background: linear-gradient(135deg, rgba(10,25,47,0.85) 0%, rgba(10,25,47,0.95) 100%);"></div>
-        <div class="hero-content fade-in-up" style="max-width: 1100px;">
-            <h1 class="hero-title" style="font-size: 64px; margin-bottom: 40px; line-height: 1.4; text-shadow: 0 10px 30px rgba(0,0,0,0.8);">
-                <span style="font-weight: 500; font-size: 42px; display: block; margin-bottom: 20px;">手間のかかる改修工事を、</span>
-                <span class="text-gradient" style="background: var(--accent-gradient); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; font-weight: 900;">もっと楽でスマートに。</span>
-            </h1>
-            <p class="hero-sub" style="font-size: 24px; font-weight: 500; letter-spacing: 1.5px; color: #fff; text-shadow: 0 4px 15px rgba(0,0,0,0.9); margin-bottom: 60px; line-height: 1.8;">
-                1日300万人が利用する<strong style="color: var(--accent-color); font-weight: 900; border-bottom: 2px solid var(--accent-color); padding-bottom: 2px;">渋谷駅改修</strong>を牽引した一級建築士が、<br class="pc-only">あなたの代わりにプロジェクトを推進
-            </p>
-            
-            <div class="cta-btn hero-cta">
-                <a href="#contact" style="background: var(--accent-gradient); color: #000; font-size: 22px; padding: 25px 80px; display: inline-flex; align-items: center; gap: 15px; border-radius: 80px; box-shadow: 0 10px 40px rgba(242, 169, 0, 0.4); position: relative; overflow: hidden; transition: all 0.4s ease;">
-                    <span style="font-weight: 900;">まずは無料相談から始める</span>
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- お悩み -->
-    <section id="problems" class="section bg-light" style="padding-bottom: 80px;">
-        <div class="container fade-in-up">
-            <div class="section-head">
-                <span class="section-en">PROBLEMS</span>
-                <h2 class="section-title">こんなお悩みありませんか？</h2>
-            </div>
-            <div class="problems-grid" style="gap: 40px;">
-                <div class="problem-card" style="background: #fff; border: 2px solid #E2E8F0; border-radius: 16px; padding: 40px 30px; position: relative; border-bottom: none; box-shadow: 0 20px 40px rgba(0,0,0,0.05); overflow: hidden;">
-                    <div style="position: absolute; top: 0; left: 0; width: 100%; height: 6px; background: #e53935;"></div>
-                    <div class="illustration-icon" style="background: rgba(229,57,53,0.1); box-shadow: none;">
-                        <svg viewBox="0 0 24 24" style="stroke: #e53935;"><path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z"/><path d="M12 6V12L16 14"/></svg>
-                    </div>
-                    <p style="font-size: 17px; font-weight: 500; color: #555;">メインの仕事が忙しくて、<br><strong style="font-size: 22px; color: #e53935; margin-top: 15px; font-weight: 900;">小規模改修の会議や調整につかう時間がない</strong></p>
-                </div>
-                <div class="problem-card" style="background: #fff; border: 2px solid #E2E8F0; border-radius: 16px; padding: 40px 30px; position: relative; border-bottom: none; box-shadow: 0 20px 40px rgba(0,0,0,0.05); overflow: hidden;">
-                    <div style="position: absolute; top: 0; left: 0; width: 100%; height: 6px; background: #e53935;"></div>
-                    <div class="illustration-icon" style="background: rgba(229,57,53,0.1); box-shadow: none;">
-                        <svg viewBox="0 0 24 24" style="stroke: #e53935;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
-                    </div>
-                    <p style="font-size: 17px; font-weight: 500; color: #555;">改修工事は細かい判断が求められて、<br><strong style="font-size: 22px; color: #e53935; margin-top: 15px; font-weight: 900;">仕事が中断されるのが苦痛だ</strong></p>
-                </div>
-                <div class="problem-card" style="background: #fff; border: 2px solid #E2E8F0; border-radius: 16px; padding: 40px 30px; position: relative; border-bottom: none; box-shadow: 0 20px 40px rgba(0,0,0,0.05); overflow: hidden;">
-                    <div style="position: absolute; top: 0; left: 0; width: 100%; height: 6px; background: #e53935;"></div>
-                    <div class="illustration-icon" style="background: rgba(229,57,53,0.1); box-shadow: none;">
-                        <svg viewBox="0 0 24 24" style="stroke: #e53935;"><path d="M12 1v22"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
-                    </div>
-                    <p style="font-size: 17px; font-weight: 500; color: #555;">改修工事の見積りが妥当か判断できずに、<br><strong style="font-size: 22px; color: #e53935; margin-top: 15px; font-weight: 900;">結局「言い値」で契約するしかない</strong></p>
-                </div>
-            </div>
-            
-            <div style="margin-top: 60px; text-align: center;">
-                <div style="display: inline-block; background: var(--primary-color); color: #fff; padding: 40px 60px; border-radius: 20px; box-shadow: 0 20px 50px rgba(10,25,47,0.2); position: relative;">
-                    <h2 style="font-size: 32px; font-weight: 900; line-height: 1.6; margin: 0; letter-spacing: 1px;">
-                        <span style="color: var(--accent-color);">「改修工事」</span>だからこその<br>
-                        「手間」や「悩み」ってありますよね。
-                    </h2>
-                </div>
-                <div class="problem-arrow" style="margin-top: 30px;">
-                    <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="var(--primary-color)" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- 解決 ＆ メリット (結合) -->
-    <section id="benefits" class="section solutions-section" style="padding: 120px 0;">
-        <div class="container fade-in-up">
-            <span class="solution-badge" style="background: #fff; color: var(--primary-color); box-shadow: 0 10px 20px rgba(0,0,0,0.1); padding: 12px 30px; font-size: 20px;">そのお悩み、私たちが解決します</span>
-            
-            <p class="solution-sub-text" style="color: #fff; font-size: 24px; margin-bottom: 80px; margin-top: 30px; line-height: 1.8;">
-                Archi Hackが施主様の<strong style="color: var(--accent-color); font-size: 32px;">「完全なる右腕」</strong>となって、<br class="pc-only">
-                改修プロジェクトを推進します。
-            </p>
-
-            <div class="section-head text-white" style="margin-bottom: 60px;">
-                <h2 class="section-title text-white" style="font-size: 36px; padding-bottom: 20px;">本サービスのメリット</h2>
-            </div>
-            
-            <div class="benefits-list" style="color: var(--text-main);">
-                <div class="benefit-item">
-                    <div class="benefit-num">01</div>
-                    <div class="benefit-content" style="padding: 40px 30px;">
-                        <div class="illustration-icon">
-                            <svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-                        </div>
-                        <h3 style="font-size: 24px;">お客さまの稼働は<br>最大90%減</h3>
-                        <p style="font-size: 16px; line-height: 1.8; color: var(--text-light); text-align: left;">会議や調整業務を完全代行。<br>施主様は重要な経営判断にのみ集中できます。</p>
+    <main>
+        <!-- HERO -->
+        <section class="hero">
+            <div class="hero-bg" aria-hidden="true"></div>
+            <div class="hero-inner">
+                <div class="hero-content">
+                    <p class="eyebrow fade">PROJECT / CONSTRUCTION MANAGEMENT</p>
+                    <h1 class="hero-title fade d1"><span class="nw">手間のかかる<br class="sp-br">改修工事を、</span><br><span class="nw">もっと楽で<br class="sp-br">スマートに。</span></h1>
+                    <p class="hero-lead fade d2">渋谷駅の改修を施主として担当した一級建築士が、あなたの代わりにプロジェクトを進めます。</p>
+                    <div class="hero-actions fade d3">
+                        <a href="#contact" class="btn btn-gold">無料で相談する<span class="arrow">→</span></a>
+                        <a href="#service" class="btn btn-line">サービスを見る</a>
                     </div>
                 </div>
-                <div class="benefit-item">
-                    <div class="benefit-num">02</div>
-                    <div class="benefit-content" style="padding: 40px 30px;">
-                        <div class="illustration-icon">
-                            <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10z"/></svg>
-                        </div>
-                        <h3 style="font-size: 24px;">専門用語だらけのやりとりを<br>完全翻訳</h3>
-                        <p style="font-size: 16px; line-height: 1.8; color: var(--text-light); text-align: left;">専門用語をわかりやすく解説。<br>図面チェックから現場確認までプロが厳しく監査します。</p>
-                    </div>
-                </div>
-                <div class="benefit-item">
-                    <div class="benefit-num">03</div>
-                    <div class="benefit-content" style="padding: 40px 30px;">
-                        <div class="illustration-icon">
-                            <svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
-                        </div>
-                        <h3 style="font-size: 24px;">第三者目線で<br>見積りを査定</h3>
-                        <p style="font-size: 16px; line-height: 1.8; color: var(--text-light); text-align: left;">専門家の目で建設会社の見積もりを厳格に査定。<br>無駄を省き、大幅なコストダウンを実現します。</p>
-                    </div>
-                </div>
+                <figure class="hero-figure fade d2">
+                    <svg viewBox="0 0 520 420" role="img" aria-label="改修する範囲を示した建物の立面図">
+                        <g fill="none" stroke="rgba(255,255,255,.75)" stroke-width="1.2">
+                            <path d="M40 390 H500"/>
+                            <rect x="90" y="70" width="220" height="320"/>
+                            <rect x="310" y="170" width="150" height="220"/>
+                            <path d="M90 70 L200 30 L310 70"/>
+                        </g>
+                        <g stroke="rgba(255,255,255,.35)" stroke-width="1">
+                            <path d="M90 134 H310 M90 198 H310 M90 262 H310 M90 326 H310 M310 225 H460 M310 280 H460 M310 335 H460"/>
+                        </g>
+                        <g fill="rgba(255,255,255,.12)" stroke="rgba(255,255,255,.45)" stroke-width="1">
+                            <rect x="110" y="88" width="38" height="30"/><rect x="181" y="88" width="38" height="30"/><rect x="252" y="88" width="38" height="30"/>
+                            <rect x="110" y="152" width="38" height="30"/><rect x="181" y="152" width="38" height="30"/><rect x="252" y="152" width="38" height="30"/>
+                            <rect x="110" y="280" width="38" height="30"/><rect x="181" y="280" width="38" height="30"/><rect x="252" y="280" width="38" height="30"/>
+                            <rect x="330" y="240" width="30" height="26"/><rect x="380" y="240" width="30" height="26"/><rect x="425" y="240" width="22" height="26"/>
+                            <rect x="185" y="345" width="30" height="45"/>
+                        </g>
+                        <rect x="78" y="190" width="244" height="80" fill="rgba(196,154,69,.16)" stroke="#c49a45" stroke-width="2" stroke-dasharray="7 5"/>
+                        <rect x="300" y="274" width="172" height="66" fill="rgba(196,154,69,.16)" stroke="#c49a45" stroke-width="2" stroke-dasharray="7 5"/>
+                        <g stroke="rgba(255,255,255,.5)" stroke-width="1">
+                            <path d="M40 70 V390 M34 70 H46 M34 390 H46"/>
+                            <path d="M90 408 H460 M90 402 V414 M460 402 V414"/>
+                        </g>
+                    </svg>
+                    <figcaption><span><i></i>改修する範囲</span><span><i class="w"></i>使いながらの建物</span></figcaption>
+                </figure>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- 実績と選ばれる理由 -->
-    <section id="reasons" class="section bg-light">
-        <div class="container fade-in-up">
-            <div class="section-head">
-                <span class="section-en">REASONS TO CHOOSE US</span>
-                <h2 class="section-title">選ばれる理由</h2>
+        <!-- NUMBERS -->
+        <section class="numbers" aria-label="実績の数字">
+            <div class="container numbers-grid">
+                <div class="num-item fade"><p class="num-label">担当プロジェクト規模</p><p class="num-value">〜<b>1,000</b><small>億円</small></p></div>
+                <div class="num-item fade d1"><p class="num-label">発注件数</p><p class="num-value"><b>100</b><small>件以上</small></p><p class="num-note">うち改修工事 約7割</p></div>
+                <div class="num-item fade d2"><p class="num-label">施主としての経験</p><p class="num-value"><b>10</b><small>年以上</small></p></div>
+                <div class="num-item fade d3"><p class="num-label">見積り査定による最大減額</p><p class="num-value">約<b>30</b><small>億円</small></p></div>
             </div>
-            
-            <div class="achievement-box">
-                <h3>圧倒的な「プロの施主」としての実績</h3>
-                <ul class="achievement-list">
-                    <li><span>担当プロジェクト金額規模</span> <span class="achieve-highlight">数百万〜約1,000億円</span></li>
-                    <li><span>合計発注件数</span> <span class="achieve-highlight">100件以上<span style="font-size:16px; margin-left: 10px;">（内、改修工事7割）</span></span></li>
-                    <li><span>施主専門の経験</span> <span class="achieve-highlight">10年以上</span></li>
-                    <li><span>見積り査定による最大減額</span> <span class="achieve-highlight" style="color: #FF5252;">約30億円</span></li>
-                    <li style="margin-top: 20px;">
-                        <span style="color:var(--accent-color); font-size:16px;">担当プロジェクト例</span>
-                        <div style="font-size:18px; font-weight:normal; margin-top:10px;">渋谷駅改修、渋谷駅街区土地区画整理事業、東急新横浜線計画、木造駅耐震改修など</div>
-                    </li>
+        </section>
+
+        <!-- PROBLEM -->
+        <section id="problem" class="section">
+            <div class="container">
+                <div class="head fade">
+                    <p class="label"><span>01</span>PROBLEM</p>
+                    <h2 class="title">改修工事の、よくある悩み</h2>
+                </div>
+                <div class="problem-grid">
+                    <div class="problem fade d1">
+                        <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="25" r="17"/><path d="M24 15v10l7 5M19 4h10"/></svg>
+                        <h3>調整に時間を<br>取られる</h3>
+                    </div>
+                    <div class="problem fade d2">
+                        <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6 44 41H4Z"/><path d="M24 19v10M24 34v1.5"/></svg>
+                        <h3>判断のたびに<br>本業が止まる</h3>
+                    </div>
+                    <div class="problem fade d3">
+                        <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M11 5h19l8 8v30H11Z"/><path d="M30 5v8h8M20 23a4.5 4.5 0 1 1 6 4.2c-1.3.6-2 1.4-2 2.8v1M24 36v1"/></svg>
+                        <h3>見積りが妥当か<br>わからない</h3>
+                    </div>
+                </div>
+                <p class="bridge fade"><strong>Archi Hackが「施主の右腕」</strong><br class="sp-br">になって解決します。</p>
+            </div>
+        </section>
+
+        <!-- SERVICE -->
+        <section id="service" class="section bg-tint">
+            <div class="container">
+                <div class="head fade">
+                    <p class="label"><span>02</span>SERVICE</p>
+                    <h2 class="title">面倒なやりとりは、<br class="sp-br">すべて私たちが</h2>
+                </div>
+
+                <div class="role fade" role="img" aria-label="お客様とArchi Hack、設計者・施工会社の関係図">
+                    <div class="role-box">
+                        <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="16" r="8"/><path d="M8 42c2-9 8-13 16-13s14 4 16 13"/></svg>
+                        <p class="role-k">お客様</p>
+                        <p class="role-s">大事な判断だけ</p>
+                    </div>
+                    <div class="role-arrow l"><span>報告・提案</span></div>
+                    <div class="role-box main">
+                        <img src="archihack_mark_white.png" alt="" width="168" height="200" loading="lazy">
+                        <p class="role-k">Archi Hack</p>
+                        <p class="role-s">施主の右腕</p>
+                    </div>
+                    <div class="role-arrow"><span>調整・交渉・確認</span></div>
+                    <div class="role-box">
+                        <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 42h36M10 42V18l10-6v30M20 22h18v20M14 22h2M14 28h2M14 34h2M26 28h2M32 28h2M26 34h2M32 34h2"/></svg>
+                        <p class="role-k">設計者・施工会社</p>
+                        <p class="role-s">行政・テナントなど</p>
+                    </div>
+                </div>
+
+                <div class="merit-grid">
+                    <div class="merit fade d1">
+                        <p class="merit-big">90<small>%</small></p>
+                        <p class="merit-t">お客様の手間を最大90%削減</p>
+                    </div>
+                    <div class="merit fade d2">
+                        <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M5 9h24v16H15l-6 5v-5H5Z"/><path d="M33 17h10v16h-4v5l-6-5H19v-4"/></svg>
+                        <p class="merit-t">専門用語をやさしく翻訳</p>
+                    </div>
+                    <div class="merit fade d3">
+                        <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="20" cy="20" r="13"/><path d="m30 30 13 13M15 14l5 7 5-7M14 21h12M14 25h12M20 21v8"/></svg>
+                        <p class="merit-t">見積りを第三者の目で査定</p>
+                    </div>
+                </div>
+
+                <div class="phase fade">
+                    <h3 class="phase-title">企画から竣工まで、発注者側で関わります</h3>
+                    <ol class="phase-list">
+                        <li><span class="phase-step">企画</span><span class="phase-desc">方針・予算</span></li>
+                        <li><span class="phase-step">設計</span><span class="phase-desc">設計者選び</span></li>
+                        <li><span class="phase-step">発注</span><span class="phase-desc">見積り査定</span></li>
+                        <li><span class="phase-step">施工</span><span class="phase-desc">品質の確認</span></li>
+                        <li><span class="phase-step">竣工</span><span class="phase-desc">検査・引渡し</span></li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <!-- RECORD -->
+        <section id="record" class="section record">
+            <div class="record-bg" aria-hidden="true"></div>
+            <div class="container record-inner">
+                <div class="head fade">
+                    <p class="label light"><span>03</span>TRACK RECORD</p>
+                    <h2 class="title">施主として担当した主なプロジェクト</h2>
+                </div>
+                <ul class="record-list">
+                    <li class="fade"><span class="record-tag">駅・改修</span><h3>渋谷駅改修</h3></li>
+                    <li class="fade d1"><span class="record-tag">再開発</span><h3>渋谷駅街区<br>土地区画整理事業</h3></li>
+                    <li class="fade d2"><span class="record-tag">鉄道計画</span><h3>東急新横浜線計画</h3></li>
+                    <li class="fade d3"><span class="record-tag">耐震改修</span><h3>木造駅の耐震改修</h3></li>
                 </ul>
             </div>
+        </section>
 
-            <div class="reasons-grid" style="grid-template-columns: repeat(2, 1fr);">
-                <div class="reason-card">
-                    <div class="illustration-icon" style="margin: 0 auto 20px auto;">
-                        <svg viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M9 8h1"/><path d="M9 12h1"/><path d="M9 16h1"/><path d="M14 8h1"/><path d="M14 12h1"/><path d="M14 16h1"/><path d="M5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16"/></svg>
-                    </div>
-                    <div class="reason-badge">他社との違い 01</div>
-                    <h3>元大手ディベロッパー<br>だからこその施主目線</h3>
-                    <p style="text-align: left;">「事業を作る施主」の経験を活かし、<br>事業主視点でプロジェクトを成功に導きます。</p>
+        <!-- WHY -->
+        <section id="why" class="section">
+            <div class="container">
+                <div class="head fade">
+                    <p class="label"><span>04</span>WHY ARCHI HACK</p>
+                    <h2 class="title">選ばれる理由</h2>
                 </div>
-                <div class="reason-card">
-                    <div class="illustration-icon" style="margin: 0 auto 20px auto;">
-                        <svg viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
-                    </div>
-                    <div class="reason-badge">他社との違い 02</div>
-                    <h3>経験豊富な<br>一級建築士が担当</h3>
-                    <p style="text-align: left;">実務と専門知識を兼ね備えたプロが、<br>最後まで責任を持ってあなたのプロジェクトを牽引します。</p>
-                </div>
-                <div class="reason-card">
-                    <div class="illustration-icon" style="margin: 0 auto 20px auto;">
-                        <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
-                    </div>
-                    <div class="reason-badge">他社との違い 03</div>
-                    <h3>技術だけじゃない<br>「想い」に寄り添うサポート</h3>
-                    <p style="text-align: left;">不安や疑問に丁寧にお答えし、<br>お客様に寄り添う親身なサポートをお約束します。</p>
-                </div>
-                <div class="reason-card">
-                    <div class="illustration-icon" style="margin: 0 auto 20px auto;">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
-                    </div>
-                    <div class="reason-badge">他社との違い 04</div>
-                    <h3>改修工事の<br>経験が圧倒的に豊富</h3>
-                    <p style="text-align: left;">渋谷駅など、難易度の高い大規模改修を多数経験。<br>複雑な制約や課題を乗り越える確かなノウハウがあります。</p>
+                <div class="why-grid">
+                    <div class="why fade d1"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M4 24s8-12 20-12 20 12 20 12-8 12-20 12S4 24 4 24Z"/><circle cx="24" cy="24" r="6"/></svg><h3>元大手<br class="sp-br">ディベロッパーの<br>施主目線</h3></div>
+                    <div class="why fade d2"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M9 33a15 15 0 0 1 30 0M5 33h38v5H5ZM24 18v-6M19 19l-1-6h12l-1 6"/></svg><h3>経験豊富な<br>一級建築士が担当</h3></div>
+                    <div class="why fade d3"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 42h36M10 42V14h20v28M30 24h8v18M15 20h3M22 20h3M15 27h3M22 27h3M15 34h3M22 34h3"/></svg><h3>難しい改修の<br>経験が豊富</h3></div>
+                    <div class="why fade"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 40S6 29 6 17a9 9 0 0 1 18-3 9 9 0 0 1 18 3c0 12-18 23-18 23Z"/></svg><h3>技術だけでなく<br>想いに寄り添う</h3></div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- ターゲット -->
-    <section class="section">
-        <div class="container fade-in-up">
-            <div class="section-head">
-                <span class="section-en">TARGET</span>
-                <h2 class="section-title">こんな方に選ばれています</h2>
+        <!-- FLOW -->
+        <section id="flow" class="section bg-tint">
+            <div class="container">
+                <div class="head fade">
+                    <p class="label"><span>05</span>FLOW</p>
+                    <h2 class="title">ご相談からの流れ</h2>
+                </div>
+                <ol class="flow-list">
+                    <li class="fade"><span class="flow-no">STEP 01</span><h3>無料相談</h3></li>
+                    <li class="fade d1"><span class="flow-no">STEP 02</span><h3>ご提案・お見積り</h3></li>
+                    <li class="fade d2"><span class="flow-no">STEP 03</span><h3>ご契約</h3></li>
+                    <li class="fade d3"><span class="flow-no">STEP 04</span><h3>プロジェクト開始</h3></li>
+                </ol>
             </div>
-            <ul class="target-list">
-                <li>
-                    <span class="check-icon">✓</span>
-                    業務が忙しくて、小規模の改修プロジェクト（10億円未満）には時間を割けない方
-                </li>
-                <li>
-                    <span class="check-icon">✓</span>
-                    改修工事を予定しているけど、ノウハウや専門性がないので困っている方
-                </li>
-                <li>
-                    <span class="check-icon">✓</span>
-                    工事費を抑えたいけど、言い値で契約するしかない方
-                </li>
-            </ul>
-        </div>
-    </section>
+        </section>
 
-    <!-- 流れとFAQ（省略せずフルに記述） -->
-    <section id="flow" class="section bg-light">
-        <div class="container fade-in-up">
-            <div class="section-head">
-                <span class="section-en">FLOW</span>
-                <h2 class="section-title">お申込み・プロジェクトの流れ</h2>
-            </div>
-            <div class="flow-steps">
-                <div class="step-card">
-                    <div class="step-label">Step 01</div>
-                    <h3>無料相談・ヒアリング</h3>
-                    <p>プロジェクトの概要、ご予算、現在の課題やご不安について、まずはお気軽にご相談ください。</p>
+        <!-- FAQ -->
+        <section id="faq" class="section">
+            <div class="container narrow">
+                <div class="head fade">
+                    <p class="label"><span>06</span>FAQ</p>
+                    <h2 class="title">よくある質問</h2>
                 </div>
-                <div class="step-arrow"></div>
-                <div class="step-card">
-                    <div class="step-label">Step 02</div>
-                    <h3>ご提案・お見積り</h3>
-                    <p>ヒアリング内容をもとに、どのようなPM/CM業務が必要か、最適なプランと報酬のお見積りをご提示します。</p>
-                </div>
-                <div class="step-arrow"></div>
-                <div class="step-card">
-                    <div class="step-label">Step 03</div>
-                    <h3>ご契約</h3>
-                    <p>提案内容と費用にご納得いただけましたら、PM/CM（マネジメント）業務委託契約を締結いたします。</p>
-                </div>
-                <div class="step-arrow"></div>
-                <div class="step-card highlight-step">
-                    <div class="step-label">Step 04</div>
-                    <h3>プロジェクト開始</h3>
-                    <p>設計者の選定、デザインの監修、施工会社の入札・見積査定など、施主様の右腕として業務をスタートします。</p>
+                <div class="faq fade">
+                    <details>
+                        <summary>どの段階から相談するのが良いですか？</summary>
+                        <p>構想の段階など、できるだけ早いうちがおすすめです。初めの方針がコストと品質を大きく左右します。</p>
+                    </details>
+                    <details>
+                        <summary>費用（PM/CMフィー）はどのくらいですか？</summary>
+                        <p>総事業費の数％程度が目安です。見積り査定で減らせる工事費が、報酬を上回ることも多くあります。</p>
+                    </details>
+                    <details>
+                        <summary>設計が進んでいたり、施工会社が決まっていても依頼できますか？</summary>
+                        <p>はい。見積りのチェックだけ、施工中の確認だけ、といったご依頼も承ります。</p>
+                    </details>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section id="faq" class="section">
-        <div class="container fade-in-up">
-            <div class="section-head">
-                <span class="section-en">FAQ</span>
-                <h2 class="section-title">よくある質問</h2>
-            </div>
-            <div class="faq-accordion">
-                <div class="faq-item">
-                    <div class="faq-q">
-                        <div><span>Q.</span> どの段階から相談するのが良いですか？</div>
-                        <div class="toggle-icon">＋</div>
-                    </div>
-                    <div class="faq-a">
-                        <p><span>A.</span> 土地・テナント探しの段階、または「建物を改装したい」という構想段階など、できるだけ早い段階でのご相談が最も効果的です。初期段階でのプロジェクト方針の決定が、その後のコストや品質を大きく左右します。</p>
-                    </div>
+        <!-- PROFILE -->
+        <section id="profile" class="section bg-tint">
+            <div class="container">
+                <div class="head fade">
+                    <p class="label"><span>07</span>PROFILE</p>
+                    <h2 class="title">代表プロフィール</h2>
                 </div>
-                <div class="faq-item">
-                    <div class="faq-q">
-                        <div><span>Q.</span> 費用（PM/CMフィー）はどのくらいかかりますか？</div>
-                        <div class="toggle-icon">＋</div>
+                <div class="profile fade">
+                    <div class="profile-photo">
+                        <img src="profile.jpg" alt="代表 妹尾 和俊" width="640" height="800" loading="lazy" decoding="async">
                     </div>
-                    <div class="faq-a">
-                        <p><span>A.</span> プロジェクトの規模や難易度によりますが、総事業費の数％程度となるのが一般的です。ただし、我々が介入することで得られる「建築費の削減効果（コストダウン）」が報酬額を大きく上回るケースがほとんどであり、実質的な施主様の手出し費用はマイナス（利益が出る）になることも多々あります。</p>
-                    </div>
-                </div>
-                <div class="faq-item">
-                    <div class="faq-q">
-                        <div><span>Q.</span> すでに設計が進んでいる、または施工会社が決まっている場合でも依頼できますか？</div>
-                        <div class="toggle-icon">＋</div>
-                    </div>
-                    <div class="faq-a">
-                        <p><span>A.</span> はい、可能です。見積もりの第三者チェック（査定）や、施工中の現場監理のみのサポートなど、現状のフェーズに合わせたスポットでのご依頼も承っております。</p>
+                    <div class="profile-body">
+                        <p class="profile-role">Archi Hack合同会社 代表社員 / 一級建築士</p>
+                        <p class="profile-name">妹尾 和俊<span>KAZUTOSHI SENOO</span></p>
+                        <ul class="profile-career">
+                            <li>広島県出身 / 大阪大学大学院 修了</li>
+                            <li>東急㈱で施主として渋谷再開発・新路線計画・木造建築・リフォームを担当</li>
+                            <li>一級建築士 / 投資家 / 東急㈱渋谷開発事業部 テクニカルアドバイザー</li>
+                        </ul>
+                        <p class="profile-msg">技術だけでなく、本当の意味で施主を支えたい。その思いで Archi Hack を立ち上げました。所属する一級建築士11名とともに、プロジェクトを前に進めます。</p>
+                        <a href="https://archihack.jp/" class="text-link">Archi Hack 公式サイトへ<span class="arrow">→</span></a>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section class="section bg-light">
-        <div class="container fade-in-up">
-            <div class="section-head">
-                <span class="section-en">PROFILE</span>
-                <h2 class="section-title">代表者プロフィール</h2>
-            </div>
-            <div class="profile-wrap">
-                <div class="profile-img">
-                    <img src="profile.jpg" alt="代表 妹尾 和俊" loading="lazy" width="640" height="800">
+        <!-- CONTACT -->
+        <section id="contact" class="section contact">
+            <div class="container narrow">
+                <div class="head center fade">
+                    <p class="label light"><span>08</span>CONTACT</p>
+                    <h2 class="title">まずは無料相談から</h2>
+                    <p class="desc">概算のお見積りだけでも、お気軽にどうぞ。</p>
                 </div>
-                <div class="profile-content">
-                    <p class="profile-role">Archi Hack合同会社 代表社員 / 一級建築士</p>
-                    <h3 class="profile-name">妹尾 和俊 <span>Kazutoshi Senoo</span></h3>
-                    <ul class="profile-history">
-                        <li>広島県出身 / 大阪大学大学院卒</li>
-                        <li>東急(株)で「施主」として渋谷再開発、新路線計画、木造建築、リフォームまで幅広く担当</li>
-                        <li>一級建築士 / 投資家 / 東急㈱渋谷開発事業部テクニカルアドバイザー</li>
-                    </ul>
-                    <div class="profile-message">
-                        <p>
-                            私が前職で痛感したのは、「建築士事務所が技術の話ばかりで、ほとんど施主のサポートをしてくれない」ということでした。
-                            これでは一般の初心者の方は、疑問や不安、もどかしい気持ちでいっぱいなのではないか。
-                        </p>
-                        <p>
-                            一級建築士としての経験を活かし、技術だけじゃなくて、本当の意味で施主様をサポートできないか。
-                            そのような思いから、Archi Hackを立ち上げました。
-                        </p>
-                        <p>
-                            Archi Hackに所属するのは全員が経験豊富な一級建築士です。（所属：11名）<br>
-                            何よりもお客様の気持ちに寄り添ってサポートをすることを強みにしています。
-                            不安や疑問がたくさんで、どこから手をつけていいかもわからない、そんなお客様の夢を実現する力になれたら非常に嬉しいです。
-                        </p>
+                <form class="form fade" id="pmContactForm">
+                    <div class="form-row">
+                        <div class="field">
+                            <label for="company">法人名<span class="optional">任意</span></label>
+                            <input type="text" id="company" name="company" placeholder="株式会社○○">
+                        </div>
+                        <div class="field">
+                            <label for="name">お名前<span class="required">必須</span></label>
+                            <input type="text" id="name" name="name" required placeholder="山田 太郎">
+                        </div>
                     </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="contact" class="section contact-section">
-        <div class="container fade-in-up">
-            <div class="contact-box">
-                <div class="section-head" style="margin-bottom: 30px;">
-                    <span class="section-en">CONTACT</span>
-                    <h2 class="section-title">まずは無料相談から</h2>
-                </div>
-                <p class="contact-lead">プロジェクトについてのご相談、概算のお見積りなど、<br class="pc-only">まずはお気軽にお問い合わせください。</p>
-                <form class="contact-form" id="pmContactForm">
-                    <!-- FormSubmit Configuration -->
-                    <!-- 注意: 上記の_nextURLは必要に応じてサンクスページ等に変更してください -->
-
-                    <div class="form-group">
-                        <label for="company">法人名（個人の場合は不要）</label>
-                        <input type="text" id="company" name="company" placeholder="例：株式会社○○">
+                    <div class="form-row">
+                        <div class="field">
+                            <label for="email">メールアドレス<span class="required">必須</span></label>
+                            <input type="email" id="email" name="email" required placeholder="info@example.com">
+                        </div>
+                        <div class="field">
+                            <label for="phone">電話番号<span class="optional">任意</span></label>
+                            <input type="tel" id="phone" name="phone" placeholder="090-1234-5678">
+                        </div>
                     </div>
-                    <div class="form-group">
-                        <label for="name">お名前 <span class="required">必須</span></label>
-                        <input type="text" id="name" name="name" required placeholder="例：山田 太郎">
+                    <div class="field">
+                        <label for="inquiry">ご相談内容<span class="required">必須</span></label>
+                        <textarea id="inquiry" name="message" rows="6" required placeholder="プロジェクトの概要、いまの課題、ご相談したいことなどをご記入ください。"></textarea>
                     </div>
-                    <div class="form-group">
-                        <label for="email">メールアドレス <span class="required">必須</span></label>
-                        <input type="email" id="email" name="email" required placeholder="例：info@example.com">
-                    </div>
-                    <div class="form-group">
-                        <label for="phone">電話番号</label>
-                        <input type="tel" id="phone" name="phone" placeholder="例：090-1234-5678">
-                    </div>
-                    <div class="form-group">
-                        <label for="message">ご相談内容 <span class="required">必須</span></label>
-                        <textarea id="message" name="message" rows="6" required placeholder="建設予定のプロジェクト概要、現在の課題感、ご相談したい内容などをご自由にご記入ください。"></textarea>
-                    </div>
-                    <div class="form-submit">
-                        <button type="submit" class="submit-btn">無料で相談・問い合わせる</button>
-                        <p class="form-status" id="pmFormStatus" role="status" aria-live="polite"></p>
-                    </div>
+                    <button type="submit" class="btn btn-gold btn-submit">無料で相談する<span class="arrow">→</span></button>
+                    <p class="form-status" id="pmFormStatus" role="status" aria-live="polite"></p>
                 </form>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
-    <!-- フッター -->
     <footer class="footer">
-        <div class="container">
-            <h2 style="font-size: 20px; font-weight: 700; color: #fff; margin-bottom: 8px;">Archi Hack合同会社</h2>
-            <p style="font-size: 14px; color: rgba(255,255,255,.7); margin-bottom: 20px;">東京都港区南青山三丁目1番36号 青山丸竹ビル6F</p>
-            <div class="footer-links">
-                <a href="https://archihack.jp/" target="_blank" rel="noopener">Archi Hack トップ</a>
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <img src="archihack_mark_white.png" alt="" width="168" height="200" loading="lazy">
+                <div>
+                    <p class="footer-name">ARCHI HACK</p>
+                    <p class="footer-company">Archi Hack合同会社</p>
+                    <p class="footer-address">東京都港区南青山三丁目1番36号 青山丸竹ビル6F</p>
+                </div>
+            </div>
+            <nav class="footer-nav" aria-label="フッターメニュー">
+                <a href="https://archihack.jp/">Archi Hack トップ</a>
+                <a href="#contact">お問い合わせ</a>
                 <a href="https://archihack.jp/privacy.html" target="_blank" rel="noopener">プライバシーポリシー</a>
                 <a href="https://archihack.jp/tokushoho.html" target="_blank" rel="noopener">特定商取引法に基づく表示</a>
-            </div>
-            <p class="copyright">&copy; 2026 Archi Hack LLC. All Rights Reserved.</p>
+            </nav>
         </div>
+        <p class="copyright">&copy; 2026 Archi Hack LLC. All Rights Reserved.</p>
     </footer>
+
+    <a href="#contact" class="sp-cta" id="spCta">無料で相談する</a>
 
     <script src="script.js"></script>
 </body>
